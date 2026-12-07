@@ -1,0 +1,6 @@
+{
+  "name": "Bitdefender Business Security Guide",
+  "description": "Independent B2B cybersecurity resource helping small businesses, startups, and remote teams protect their devices and data with Bitdefender Business and GravityZone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
